@@ -17,11 +17,10 @@ Then open http://localhost:8080.
 | `index.html` | Home: hero, two case study previews, link to experience |
 | `work.html` | All projects: four cards, each linking to a case study |
 | `case-study-1.html` … `case-study-4.html` | Case studies with the scroll-tracking section list |
-| `about.html` | Experience timeline with "See works" carousels, resume download, hobbies |
+| `about.html` | Experience timeline with "See works" carousels, hobbies |
 | `contact.html` | Location, phone, email and the "Send Wei an email" menu |
 | `css/styles.css` | All styles. Colors and type sizes are tokens at the top |
 | `js/site.js` | Shared nav and footer, plus page behaviours |
-| `assets/Wei-Li-Resume.pdf` | Placeholder resume |
 
 ## Tweaking the design
 
@@ -32,7 +31,7 @@ When the site runs on your computer (localhost), a **Tweak** button appears bott
 Search the project for `TODO(Wei)` to find every spot.
 
 1. **Contact details**: edit the `SITE` object at the top of `js/site.js` (email, phone, location, LinkedIn). Every page reads from it.
-2. **Resume**: replace `assets/Wei-Li-Resume.pdf`, keeping the same file name.
+2. **Resume**: taken down for now; the PDF is kept locally in `drafts/`.
 3. **Images**: each grey striped box (`<div class="ph" ...>`) says what image goes there and at what ratio. Replace the whole `div` with an image, for example:
    ```html
    <img src="assets/case-1-cover.jpg" alt="Describe the image" style="aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px;">

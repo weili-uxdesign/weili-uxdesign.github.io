@@ -21,7 +21,6 @@ const SITE = {
   phone: "(647) 510 4737",
   location: "Toronto, Ontario",
   linkedin: "https://www.linkedin.com/in/hi-itswei/",
-  resume: "assets/Wei-Li-Resume.pdf",
 };
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -73,7 +72,6 @@ class SiteFooter extends HTMLElement {
             <h2 class="label">View More</h2>
             <ul>
               <li><a class="link" href="${SITE.linkedin}" rel="noopener">LinkedIn</a></li>
-              <li><a class="link" href="${SITE.resume}">Resume (PDF)</a></li>
             </ul>
           </div>
         </div>
@@ -99,7 +97,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initCollageVideos();
 });
 
-// Elements marked data-site="email|phone|location|resume" take their value from SITE
+// Elements marked data-site="email|phone|location" take their value from SITE
 function fillSiteDetails() {
   document.querySelectorAll("[data-site]").forEach((el) => {
     const key = el.dataset.site;
@@ -109,7 +107,7 @@ function fillSiteDetails() {
       if (key === "email") el.href = `mailto:${value}`;
       else if (key === "phone") el.href = `tel:${value.replace(/[^\d+]/g, "")}`;
       else el.href = value;
-      if (key !== "resume") el.textContent = value;
+      el.textContent = value;
     } else {
       el.textContent = value;
     }
